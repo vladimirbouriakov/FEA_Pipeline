@@ -1,0 +1,3 @@
+Function MLOOKUP(named_selection, row, column)
+MLOOKUP = WorksheetFunction.HLookup(column, named_selection, WorksheetFunction.XMatch(row, WorksheetFunction.Index(named_selection, 0, 1)), 0)
+End Function

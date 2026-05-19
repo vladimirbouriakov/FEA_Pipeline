@@ -1,0 +1,12 @@
+Sub Automatic_Named_Selection()
+'
+' Automatic_Named_Selection Macro
+' Generate a named selection automatically sized
+'
+' Keyboard Shortcut: Ctrl+r
+'
+    Dim iName As String
+    iName = ActiveCell
+    Selection.CurrentRegion.Select
+    ActiveWorkbook.Names.Add Name:=iName, RefersTo:=Selection
+End Sub
